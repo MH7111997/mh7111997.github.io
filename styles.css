@@ -118,7 +118,7 @@ h1 {
   max-width: 600px;
   margin: 0;
   font-size: clamp(2.5rem, 5vw, 3.3rem);
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: -0.035em;
   line-height: 0.98;
 }
